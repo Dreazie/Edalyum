@@ -1,4 +1,3 @@
 # Still have no idea what i'm about to do with this
-# I gonna create the best RPG ever since
+# Learning and adapting
 # Dreazie Arkust
-# You just wait
